@@ -5,6 +5,17 @@
   *Umeå International School of Public Health, Umeå University (2010)* | Report Series 2010:11 (ISSN 1651-341X)  
   * **Focus:** Epidemiological analysis identifying clinical and sociodemographic predictors of patient loss to follow-up (LTFU) in antiretroviral therapy (ART) programs in Oromia, Ethiopia.
 ---
+### Key Epidemiological Findings & Methods
+
+| Study Component | Details |
+| :--- | :--- |
+| **Study Design** | Matched Case-Control Study within a Retrospective Cohort (Oct 2005 – Jun 2009) |
+| **Population & Sample** | **N = 692** adult ART patients (**n = 237** analytical sample: 79 cases, 158 matched controls) |
+| **Analytical Tools** | Microsoft Excel (data management), STATA (statistical modeling) |
+| **Statistical Methods** | Prevalence estimation, univariate & multivariable logistic regression |
+| **Key Outcome** | **11% overall loss to follow-up (≥3 months)**; independently associated with education level, employment status, distance to clinic, baseline functional status, treatment side effects, follow-up duration, and weight gain |
+
+---
 
 ### Abstract
 
